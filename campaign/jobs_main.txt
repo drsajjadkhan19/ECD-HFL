@@ -1,0 +1,33 @@
+orange ecdhfl 0 -
+orange hfl 0 -
+orange ecd_noft 0 -
+orange fogft 0 -
+orange proxyctx 0 -
+orange fedavg 0 -
+orange local 0 -
+eastbay ecdhfl 0 -
+eastbay hfl 0 -
+eastbay ecd_noft 0 -
+eastbay fogft 0 -
+eastbay proxyctx 0 -
+eastbay fedavg 0 -
+eastbay local 0 -
+orange ecdhfl 1 -
+orange hfl 1 -
+orange ecd_noft 1 -
+orange fogft 1 -
+eastbay ecdhfl 1 -
+eastbay hfl 1 -
+eastbay ecd_noft 1 -
+eastbay fogft 1 -
+orange ecdhfl 2 -
+orange hfl 2 -
+orange ecd_noft 2 -
+orange fogft 2 -
+eastbay ecdhfl 2 -
+eastbay hfl 2 -
+eastbay ecd_noft 2 -
+eastbay fogft 2 -
+orange ecdhfl 0 m2 m=2
+orange ecdhfl 0 m4 m=4
+orange ecdhfl 0 m16 m=16

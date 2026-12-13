@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "ECD-HFL: Hierarchical Federated Learning with an Exogenous Context Downlink"
+authors:
+  - family-names: Khan
+    given-names: Sajjad Ahmad
+    affiliation: "Department of Software Engineering, Kocaeli University"
+  - family-names: Riaz
+    given-names: Zaafir
+    affiliation: "Department of Software Engineering, Kocaeli University"
+  - family-names: Kucuk
+    given-names: Kerem
+    affiliation: "Department of Software Engineering, Kocaeli University"
+  - family-names: Kaplan
+    given-names: Kaplan
+    affiliation: "Department of Software Engineering, Kocaeli University"
+  - family-names: Konyar
+    given-names: Mehmet Zeki
+    affiliation: "Department of Software Engineering, Kocaeli University"
+  - family-names: Yahya
+    given-names: Khalid
+    affiliation: "Department of Electrical and Electronics Engineering, Istanbul Gelisim University"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Hierarchical Federated Learning with an Exogenous Context Downlink for Traffic Forecasting in 6G-Enabled Intelligent Internet of Things Systems"
+  authors:
+    - family-names: Khan
+      given-names: Sajjad Ahmad
+    - family-names: Riaz
+      given-names: Zaafir
+    - family-names: Kucuk
+      given-names: Kerem
+    - family-names: Kaplan
+      given-names: Kaplan
+    - family-names: Konyar
+      given-names: Mehmet Zeki
+    - family-names: Yahya
+      given-names: Khalid
+  journal: "Computer Modeling in Engineering & Sciences"
+  status: submitted
+  year: 2026
